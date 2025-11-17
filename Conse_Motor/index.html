@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conse_Motor</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <h2>Conse_Motor</h2>
+    
+    <section id="conseForm" hidden>
+        <h3 style="width: 250px;">Vehiculo: <span id="conseForm_lblTipo"></span></h3>
+        <label>Placa:
+            <input type="text" id="conseForm_inPlaca"></input>
+        </label>
+        <label>Color:
+            <input type="string" id="conseForm_inColor"></input>
+        </label>
+        <label hidden id="conseForm_divPrecioBase">PrecioBase:
+            <input type="number" id="conseForm_floatPrecioBase"></input>
+        </label>
+        <label hidden id="conseForm_divInModelo">Modelo:
+            <input type="string" id="conseForm_stringModelo"></input>
+        </label>
+        <div>
+            <button id="conseForm_btAceptarVehiculo" hidden>Aceptar</button>
+            <button id="conseForm_btAceptarMoto" hidden>Aceptar</button>
+            <button id="conseForm_btCancelar">Cancelar</button>
+        </div>
+    </section>
+
+    <section id="mainForm">
+        <h3>Autos Procesados</h3>
+        <table>
+            <thead>
+                <th>Placa</th>
+                <th>Color</th>
+                <th>Modelo</th>
+                <th>PrecioBase</th>
+                <th>Incremento</th>
+                <th>PrecioFinal</th>
+                <th>Comision</th>
+            </thead>
+            <tbody id="mainForm_dataConse"></tbody>
+        </table>
+        <div class="divBotones">
+            <button id="mainForm_btAgregarAutoMovil">+ AutoMovil</button>
+            <button id="mainForm_btAgregarMoto">+ Moto</button>
+        </div>
+        <h3>Resultados del Procesador</h3>
+        
+        <div class="divSalida">
+            <label>Total de Carros:
+                <span id="mainForm_lbTotalCarros"></span>
+                <br><p>Comision <span id="mainForm_lbTotalComisionCarros"></span></p>
+            </label>
+            <label>Total de Motos:
+                <span id="mainForm_lbTotalMotos"></span>
+                <br><p>Comision <span id="mainForm_lbTotalComisionMoto"></span></p>
+            </label>
+            <label>Total de Ventas:
+                <span id="mainForm_lbTotalVentas"></span>
+            </label>
+            <label>Comision Totales:
+                <span id="mainForm_lbTotalComisiones"></span>
+            </label>
+            <label>Porcentaje que representan las Comisiones:
+                <span id="mainForm_lbPorcentajeComisiones"></span>
+            </label>
+        </div>
+    </section>
+
+    <script type="module">
+        import Cl_index from "./dist/index.js";
+        new Cl_index();
+    </script>
+</body>
+
+</html>
